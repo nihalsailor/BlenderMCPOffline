@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/free_blender_mcp/__init__.py
+src/free_blender_mcp/server.py
+src/free_blender_mcp.egg-info/PKG-INFO
+src/free_blender_mcp.egg-info/SOURCES.txt
+src/free_blender_mcp.egg-info/dependency_links.txt
+src/free_blender_mcp.egg-info/entry_points.txt
+src/free_blender_mcp.egg-info/requires.txt
+src/free_blender_mcp.egg-info/top_level.txt

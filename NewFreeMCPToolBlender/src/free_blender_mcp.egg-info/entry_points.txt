@@ -1,0 +1,2 @@
+[console_scripts]
+free-blender-mcp = free_blender_mcp.server:main

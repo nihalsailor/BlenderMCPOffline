@@ -1,0 +1,29 @@
+[project]
+name = "free-blender-mcp"
+version = "1.0.0"
+description = "100% Offline and Free Blender integration through Model Context Protocol (MCP)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Local Blender MCP", email = "local@example.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mcp[cli]>=1.3.0,<2",
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+free-blender-mcp = "free_blender_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
